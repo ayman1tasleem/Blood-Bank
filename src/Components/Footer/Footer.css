@@ -1,0 +1,21 @@
+/* FOOTER SECTION */
+.footer {
+  padding: 35px 20px;
+  text-align: center;
+  background-color: #ffffff;
+  border-top: 1px solid #f0f0f0;
+}
+
+.footer-text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #8b0000;
+  margin: 0 0 8px 0;
+  letter-spacing: 0.5px;
+}
+
+.copyright {
+  font-size: 0.9rem;
+  color: #777777;
+  margin: 0;
+}

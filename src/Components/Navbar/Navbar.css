@@ -1,0 +1,218 @@
+/* NAVBAR SECTION */
+.navbar {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  box-shadow: 0 4px 20px rgba(139, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #8b0000;
+  text-decoration: none;
+  z-index: 1001;
+}
+
+.logo .icon {
+  width: 38px;
+  height: 38px;
+  background-color: #8b0000;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(139, 0, 0, 0.3);
+}
+
+.logo h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+/* DESKTOP NAV MENU WRAPPER */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  margin-left: 40px;
+}
+
+.nav-menu ul {
+  display: flex;
+  gap: 32px;
+  margin: 0 auto;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-menu li {
+  list-style: none;
+}
+
+.navbar a,
+.nav-link-item {
+  text-decoration: none;
+  color: #2c2c2c;
+  font-size: 16px;
+  font-weight: 600;
+  transition: color 0.25s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+.navbar a:hover,
+.nav-link-item:hover {
+  color: #8b0000;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-link {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff8e7;
+  color: #8b0000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+  border: 2px solid #8b0000;
+  transition: all 0.3s ease;
+  font-weight: 700;
+}
+
+.profile-link:hover {
+  background: #8b0000;
+  color: white !important;
+  transform: scale(1.05);
+}
+
+.logout-btn {
+  padding: 10px 22px;
+  background-color: #8b0000;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(139, 0, 0, 0.25);
+}
+
+.logout-btn:hover {
+  background-color: #a10000;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(139, 0, 0, 0.35);
+}
+
+.logout-btn:active {
+  transform: translateY(0);
+}
+
+/* HAMBURGER ICON BUTTON */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 21px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+}
+
+.hamburger .bar {
+  width: 100%;
+  height: 3px;
+  background-color: #8b0000;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* HAMBURGER ANIMATION WHEN ACTIVE */
+.hamburger.active .bar:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.hamburger.active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .bar:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* RESPONSIVE HAMBURGER MENU */
+@media (max-width: 868px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(12px);
+    flex-direction: column;
+    gap: 24px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 20px rgba(139, 0, 0, 0.08);
+    border-top: 1px solid rgba(139, 0, 0, 0.05);
+    box-sizing: border-box;
+
+    /* Hide offscreen by default */
+    transform: translateY(-150%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  }
+
+  .nav-menu.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-menu ul {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .logout-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}

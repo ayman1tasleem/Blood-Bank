@@ -1,0 +1,100 @@
+/* BLOOD COMPATIBILITY SECTION */
+.compatibility {
+  padding: 100px 40px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.compatibility h2 {
+  font-size: 2.8rem;
+  color: #8b0000;
+  margin: 0 0 20px 0;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.compatibility-text {
+  max-width: 700px;
+  margin: 0 auto 60px auto;
+  line-height: 1.8;
+  font-size: 1.15rem;
+  color: #4a4a4a;
+}
+
+.compatibility-container {
+  max-width: 850px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.compatibility-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 35px;
+  border-radius: 14px;
+  background-color: #fff8e7;
+  border: 1px solid rgba(245, 222, 179, 0.6);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  transition: all 0.25s ease;
+}
+
+.compatibility-row:hover {
+  transform: translateX(6px);
+  background-color: #fff3d1;
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.08);
+}
+
+.compatibility-row span {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333333;
+}
+
+.compatibility-row span:first-child {
+  color: #8b0000;
+  font-size: 1.4rem;
+  font-weight: 800;
+  min-width: 50px;
+  text-align: left;
+}
+
+.compatibility-row span:nth-child(2) {
+  color: #b22222;
+  font-weight: bold;
+}
+
+/* SPECIAL ROWS */
+.special {
+  background-color: rgba(139, 0, 0, 0.08);
+  border-color: rgba(139, 0, 0, 0.2);
+}
+
+.special:hover {
+  background-color: rgba(139, 0, 0, 0.12);
+}
+
+.special span:last-child {
+  color: #8b0000;
+  font-weight: 800;
+}
+
+@media (max-width: 600px) {
+  .compatibility {
+    padding: 60px 20px;
+  }
+
+  .compatibility-row {
+    padding: 15px 20px;
+  }
+
+  .compatibility-row span {
+    font-size: 0.95rem;
+  }
+
+  .compatibility-row span:first-child {
+    font-size: 1.2rem;
+  }
+}

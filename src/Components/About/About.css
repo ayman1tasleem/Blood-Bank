@@ -1,0 +1,66 @@
+/* WHY DONATE SECTION */
+.why-donate {
+  padding: 100px 40px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.why-donate h2 {
+  font-size: 2.8rem;
+  color: #8b0000;
+  margin: 0 0 20px 0;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.why-text {
+  max-width: 700px;
+  margin: 0 auto 60px auto;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #4a4a4a;
+}
+
+/* CARDS */
+.donate-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.donate-card {
+  width: 320px;
+  padding: 35px 25px;
+  border-radius: 18px;
+  background-color: #fff8e7;
+  border: 1px solid rgba(245, 222, 179, 0.8);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-sizing: border-box;
+}
+
+.donate-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(139, 0, 0, 0.12);
+}
+
+.donate-card h3 {
+  color: #8b0000;
+  margin: 0 0 15px 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.donate-card p {
+  line-height: 1.7;
+  color: #444444;
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+@media (max-width: 768px) {
+  .why-donate {
+    padding: 60px 20px;
+  }
+}

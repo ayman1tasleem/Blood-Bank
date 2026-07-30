@@ -1,0 +1,101 @@
+/* Request.css */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+.request-page {
+  min-height: 100vh;
+  padding: 60px 20px 80px 20px;
+  background: linear-gradient(
+    135deg,
+    #fff8e7 0%,
+    #f5deb3 40%,
+    #b22222 85%,
+    #8b0000 100%
+  );
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.request-page h1 {
+  text-align: center;
+  color: #8b0000;
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  letter-spacing: -0.5px;
+}
+
+.request-subtitle {
+  text-align: center;
+  margin: 0 auto 40px auto;
+  color: #2c2c2c;
+  font-size: 1.1rem;
+  max-width: 500px;
+  font-weight: 500;
+}
+
+.request-form {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.request-form input,
+.request-form select {
+  width: 100%;
+  padding: 16px 20px;
+  margin-bottom: 18px;
+  border: 2px solid transparent;
+  outline: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  background-color: #fff8e7;
+  color: #2c2c2c;
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.request-form input::placeholder {
+  color: #888888;
+}
+
+.request-form input:focus,
+.request-form select:focus {
+  border-color: #8b0000;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(139, 0, 0, 0.1);
+}
+
+.request-form button {
+  background: linear-gradient(135deg, #b22222, #8b0000);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  border-radius: 12px;
+  border: none;
+  padding: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.25);
+}
+
+.request-form button:hover {
+  background: linear-gradient(135deg, #c42828, #a10000);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(139, 0, 0, 0.35);
+}
+
+.request-form button:active {
+  transform: translateY(0);
+}

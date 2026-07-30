@@ -1,0 +1,142 @@
+/* Form.css */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+.container {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #fff8e7 0%,
+    #f5deb3 40%,
+    #b22222 85%,
+    #8b0000 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px 35px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.form-card h2 {
+  color: #8b0000;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.form-card p {
+  color: #555555;
+  margin: 0 0 24px 0;
+}
+
+.subtitle {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #666666;
+}
+
+/* INPUTS */
+.form-card input {
+  width: 100%;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  outline: none;
+  font-size: 0.98rem;
+  background-color: #fff8e7;
+  color: #2c2c2c;
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-card input::placeholder {
+  color: #888888;
+}
+
+.form-card input:focus {
+  border-color: #8b0000;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(139, 0, 0, 0.1);
+}
+
+/* BUTTON */
+.form-card button {
+  background: linear-gradient(135deg, #b22222, #8b0000);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 12px;
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.25);
+}
+
+.form-card button:hover {
+  background: linear-gradient(135deg, #c42828, #a10000);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(139, 0, 0, 0.35);
+}
+
+.form-card button:active {
+  transform: translateY(0);
+}
+
+/* LINKS */
+.bottom-text {
+  font-size: 0.95rem;
+  color: #444444;
+  margin-bottom: 12px !important;
+}
+
+.form-card a {
+  color: #8b0000;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.form-card a:hover {
+  color: #b22222;
+  text-decoration: underline;
+}
+
+a.home-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #8b0000;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+a.home-link:hover {
+  transform: translateX(-3px);
+  text-decoration: none;
+}

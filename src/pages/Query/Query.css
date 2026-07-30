@@ -1,0 +1,131 @@
+/* Query.css */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+.query {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #fff8e7 0%,
+    #f5deb3 40%,
+    #b22222 85%,
+    #8b0000 100%
+  );
+  font-family: "Inter", sans-serif;
+}
+
+.query-content {
+  margin-left: 260px;
+  flex: 1;
+  padding: 3rem 3.5rem;
+  box-sizing: border-box;
+}
+
+.query-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.query-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #8b0000;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.query-body {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.75rem;
+}
+
+.query-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 1.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.query-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(139, 0, 0, 0.18);
+}
+
+.query-card.solved {
+  border-left: 6px solid #2e7d32;
+  opacity: 0.9;
+}
+
+.query-card h3 {
+  margin: 0 0 0.85rem 0;
+  font-size: 1.3rem;
+  color: #8b0000;
+  font-weight: 700;
+}
+
+.query-card p {
+  margin: 0.4rem 0;
+  color: #333333;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.query-card p strong {
+  color: #1a1a1a;
+}
+
+.query-card .card-buttons {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.query-card .card-buttons button {
+  flex: 1;
+  padding: 0.7rem 0.5rem;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: all 0.25s ease;
+}
+
+.query-card .solve-btn {
+  background: linear-gradient(135deg, #b22222, #8b0000);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(139, 0, 0, 0.2);
+}
+
+.query-card .solve-btn:hover {
+  background: linear-gradient(135deg, #c42828, #a10000);
+  transform: translateY(-2px);
+}
+
+.query-card .solved-btn {
+  background: #2e7d32;
+  color: #ffffff;
+}
+
+.query-card .delete-btn {
+  background: rgba(139, 0, 0, 0.1);
+  color: #8b0000;
+  border: 1px solid rgba(139, 0, 0, 0.2) !important;
+}
+
+.query-card .delete-btn:hover {
+  background: #8b0000;
+  color: #ffffff;
+}

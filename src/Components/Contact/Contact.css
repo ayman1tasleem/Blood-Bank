@@ -1,0 +1,123 @@
+/* CONTACT SECTION */
+.contact {
+  padding: 100px 40px;
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    #fff8e7 0%,
+    #f5deb3 35%,
+    #b22222 80%,
+    #8b0000 100%
+  );
+  box-sizing: border-box;
+}
+
+.contact h2 {
+  font-size: 2.8rem;
+  color: #700000;
+  margin: 0 0 20px 0;
+  font-weight: 800;
+  text-shadow: 0 2px 8px rgba(255, 255, 255, 0.4);
+}
+
+.contact-text {
+  max-width: 700px;
+  margin: 0 auto 50px auto;
+  line-height: 1.8;
+  font-size: 1.15rem;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.contact-form {
+  max-width: 650px;
+  margin: auto;
+  padding: 45px;
+  background-color: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border: 2px solid transparent;
+  outline: none;
+  border-radius: 12px;
+  background-color: #fff8e7;
+  font-size: 1rem;
+  color: #2c2c2c;
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #8b0000;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(139, 0, 0, 0.1);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.send-btn {
+  background-color: #8b0000;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: none;
+  padding: 16px 40px;
+  margin-bottom: 35px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.25);
+}
+
+.send-btn:hover:not(:disabled) {
+  background-color: #a10000;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(139, 0, 0, 0.35);
+}
+
+.send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.contact-info {
+  border-top: 1px solid #eee;
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.contact-info p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #555555;
+}
+
+.contact-info strong {
+  color: #8b0000;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 60px 20px;
+  }
+
+  .contact-form {
+    padding: 25px;
+  }
+}
